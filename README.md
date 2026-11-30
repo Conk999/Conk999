@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Zizie! 👋</h1>
-  <p>Informatics Student @ Telkom University | Backend & Systems Enthusiast</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f2027&height=200&section=header&text=Hi!,imZizie!&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Student%20-%20Backend%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
 </div>
 
 <div align="center">
