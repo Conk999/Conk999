@@ -46,15 +46,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **Mydashboard** | Full-stack personal workspace featuring Academic tracker, Notes, Calendar (.ics LMS sync), and Telegram-connected Finance tracker. | `React` `Vite` `Node.js` `SQLite` |
-| **Database & Systems Lab** | Relational schema designs (`rent_house_db`), MySQL indexing benchmarks, and C++ Multi Linked List implementations. | `MySQL` `C++` `SQL` |
-
----
-
 ### 📫 Connect with Me
 
 <div align="left">
